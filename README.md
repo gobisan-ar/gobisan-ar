@@ -1,99 +1,70 @@
-<p align="center">
-    <a href="#">
-        <img width = "32%" src="profile.png" />
-    </a>
-</p>
+<div align="center">
 
-<h1 align="center">Hi 👋, I'm Gobisan</h1>
-<h3 align="center">I'm a data enthusiast.</h3>
+# Hi, I'm Gobisan Ananthanadarajan <img src="https://raw.githubusercontent.com/gobisan-ar/gobisan-ar/main/profile.png" width="72" alt="Gobisan" />
 
-<br/>
+**Data Engineer @ Next** · Colombo, Sri Lanka
 
-## 💡 About Me
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://gobisan-ar.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gobisan/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gobisan-ar)
 
-- 🔭 I’m currently working as a **Data Engineer**
+</div>
 
-- 📚 I’m currently learning **Data Science**
+## About
 
-- 👨‍💻 Glance of my skills and projects is available at **[My Portfolio](https://gobisan-ar.github.io/)**
+I build reliable data pipelines, analytics solutions, and practical applications that turn raw data into useful decisions. With over three years of experience in data engineering, I enjoy working across the full data journey—from ingestion and transformation to BI and machine learning.
 
-- 📫 You can reach me on **[LinkedIn](https://www.linkedin.com/in/gobisan/)**
+I'm currently focused on:
 
-<br/>
+- Scalable data engineering and modern data platforms
+- Data science, machine learning, and large language models
+- Building clear dashboards and end-to-end analytics projects
+- Learning new tools and sharing practical implementations
 
-## 🏗 Projects:
+## Featured Projects
 
-- <a href='https://github.com/stars/gobisan14/lists/data-engineering-projects' target="_blank">**Data Engineering**</a>
-- <a href='https://github.com/stars/gobisan14/lists/data-analytics-projects' target="_blank">**Data Analytics**</a>
-- <a href='https://github.com/stars/gobisan14/lists/web-application-projects' target="_blank">**Web Applications**</a>
-- <a href='https://github.com/gobisan14/WebScraping' target="_blank">**Web Scraping**</a>
-- <a href='https://github.com/gobisan14/Automation' target="_blank">**Automation**</a>
+| Project | Focus |
+| --- | --- |
+| [Bank Transaction Analysis](https://github.com/gobisan-ar/Bank-Transaction-Analysis) | End-to-end data warehousing and business intelligence |
+| [Twitter Data ETL](https://github.com/gobisan-ar/Twitter-Data-ETL) | Python and Airflow pipeline for streaming and transforming data |
+| [Superstore Sales Insights](https://github.com/gobisan-ar/Superstore_sales-Insigths) | Interactive sales reporting and business insights |
+| [Large Language Models](https://github.com/gobisan-ar/LargeLanguageModels-ML002) | Experiments and practice projects with modern LLM workflows |
+| [Machine Learning](https://github.com/gobisan-ar/MachineLearning-ML001) | A collection of hands-on machine learning exercises |
+| [Automation](https://github.com/gobisan-ar/Automation) | Useful Python scripts for automating everyday tasks |
 
+## Tech Stack
 
-</br>
+**Data & BI**  
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
-## 🧰 Technical Skills:
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-#### 📃 Programming: 
-![Python](https://img.shields.io/badge/Python-306998?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-red?style=flat&logo=java&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow.svg?style=flat&logo=javascript&logoColor=white)
-![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=flat&logo=c&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flate&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat&logo=css3&logoColor=white)
+**Data & ML**  
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 
-#### 🛢 Database Systems:
-![Microsoft_SQL_Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-F29111?style=flat&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white)
-![Postgres](https://img.shields.io/badge/Postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white)
+**Databases & Tools**  
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-#### ❄ Data Platform:
-![Databricks](https://img.shields.io/badge/Databricks-%23FF3621.svg?&style=flat&logo=databricks&logoColor=white)
-![Power_BI](https://img.shields.io/badge/Power_BI-FCD535?style=flat&logo=power-bi&logoColor=white)
-![SSIS](https://img.shields.io/badge/SSIS-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white)
-![SSAS](https://img.shields.io/badge/SSAS-0C6CBD?style=flat&logo=microsoft-sql-server&logoColor=white)
-![SSRS](https://img.shields.io/badge/SSRS-DF3900?style=flat&logo=microsoft-sql-server&logoColor=white)
+## GitHub Activity
 
-#### 🤖 Machine Learning
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=flat&logo=Keras&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white)
+<div align="center">
 
-#### ☁ Cloud:
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-%230072C6.svg?style=flat&logo=microsoftazure&logoColor=white)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=gobisan-ar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Gobisan's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gobisan-ar&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
-#### 🛠 Tools and Platforms:
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-black?style=flate&logo=github)
-![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=flat&logo=selenium&logoColor=white)
-![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=flat&logo=Apache%20Maven&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=gobisan-ar&theme=tokyonight&hide_border=true" alt="Gobisan's GitHub streak" />
 
-#### 🧩 IDEs/Editors
-![PyCharm](https://img.shields.io/badge/Pycharm-143?style=flat&logo=pycharm&logoColor=white&color=green)
-![Jupyter Notebook](https://img.shields.io/badge/Jupyter-%23FA0F00.svg?style=flat&logo=jupyter&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?style=flat&logo=Eclipse&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=flat&logo=visual-studio&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=flat&logo=visual-studio-code&logoColor=white)
-![Atom](https://img.shields.io/badge/Atom-%2366595C.svg?style=flat&logo=atom&logoColor=white)
-![Sublime Text](https://img.shields.io/badge/Sublime_Text-%23575757.svg?style=flat&logo=sublime-text&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=flat&logo=android-studio&logoColor=white)
-
-
-</br></br>
-
-<p align="center">
-    <a href="https://github.com/gobisan-ar/github-readme-streak-stats">
-        <img title="🔥 Get streak stats for your profile at git.io/streak-stats" alt="Gobisan's streak" src="https://github-readme-streak-stats.herokuapp.com/?user=gobisan-ar&theme=black-ice&hide_border=true&stroke=0000&background=060A0CD0"/>
-    </a>
-</p>
-
-<br/>
-
+</div>
