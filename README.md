@@ -29,7 +29,7 @@ I'm currently focused on:
 | [Twitter Data ETL](https://github.com/gobisan-ar/Twitter-Data-ETL) | Python and Airflow pipeline for streaming and transforming data |
 | [Superstore Sales Insights](https://github.com/gobisan-ar/Superstore_sales-Insigths) | Interactive sales reporting and business insights |
 | [Large Language Models](https://github.com/gobisan-ar/LargeLanguageModels-ML002) | Experiments and practice projects with modern LLM workflows |
-| [Machine Learning](https://github.com/gobisan-ar/MachineLearning-ML001) | A collection of hands-on machine learning exercises from [Machine Learning with PyTorch and Scikit-Learn](https://sebastianraschka.com/books/machine-learning-with-pytorch-and-scikit-learn/) book. |
+| [Machine Learning](https://github.com/gobisan-ar/MachineLearning-ML001) (🔒 Private) | A collection of hands-on machine learning exercises from [Machine Learning with PyTorch and Scikit-Learn](https://sebastianraschka.com/books/machine-learning-with-pytorch-and-scikit-learn/) book. |
 | [Automation](https://github.com/gobisan-ar/Automation) | Useful Python scripts for automating everyday tasks |
 
 ## Tech Stack
